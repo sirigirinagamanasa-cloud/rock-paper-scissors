@@ -35,6 +35,7 @@ function getcomputerchoice(){
         }   
 
     }
+    
 
     function playRound(humanchoice, computerchoice) {
 
